@@ -43,6 +43,3 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
-
-# Local development API key. Do not publish this file.
-lib/local_api_key.dart

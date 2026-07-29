@@ -5,7 +5,12 @@ import 'package:geolocator/geolocator.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
-const String openWeatherApiKey = String.fromEnvironment('OPENWEATHER_API_KEY');
+import 'local_api_key.dart';
+
+const String openWeatherApiKey = String.fromEnvironment(
+  'OPENWEATHER_API_KEY',
+  defaultValue: localOpenWeatherApiKey,
+);
 
 void main() {
   runApp(const MyApp());
