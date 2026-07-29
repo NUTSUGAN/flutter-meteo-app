@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "meteo_app",
+            "cwd": ".",
+            "request": "launch",
+            "type": "dart",
+            "toolArgs": [
+                "--dart-define",
+                "OPENWEATHER_API_KEY=REMPLACE_MOI_PAR_TA_CLE"
+            ]
+        }
+    ]
+}
